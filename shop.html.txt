@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChicBoutique - Mode & Tendances</title>
+    <!-- Chargement de la police et des icônes indispensables -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Liaison avec le fichier de style séparé -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. EN-TÊTE / NAVBAR -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">CHIC<span>BOUTIQUE</span></a>
+            <nav class="navbar">
+                <a href="#" class="nav-link active">Accueil</a>
+                <a href="#produits" class="nav-link">Boutique</a>
+                <a href="#about" class="nav-link">À Propos</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="action-btn badge-container">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge">4</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. SECTION HÉROS -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="hero-tag">Nouvelle Collection 2026</span>
+                <h1 class="hero-title">Le style n'est pas une option, c'est une identité.</h1>
+                <p class="hero-text">Découvrez nos pièces exclusives sélectionnées avec soin pour sublimer votre quotidien.</p>
+                <a href="#produits" class="hero-btn">Explorer la boutique</a>
+            </div>
+        </section>
+
+        <!-- 3. SECTION PRODUITS -->
+        <section id="produits" class="products-section">
+            <div class="section-header">
+                <h2>Articles Vedettes</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="image-container">
+                        <img src="https://unsplash.com" alt="Manteau">
+                        <span class="tag">Tendance</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Manteau Classique</h3>
+                        <p>Laine mélangée haut de gamme et coupe droite structurée.</p>
+                        <div class="price">129,00 €</div>
+                        <button class="buy-btn"><i class="fa-solid fa-cart-shopping"></i> Acheter</button>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <div class="image-container">
+                        <img src="https://unsplash.com" alt="Robe">
+                    </div>
+                    <div class="product-info">
+                        <h3>Robe Plissée Émeraude</h3>
+                        <p>Tissu fluide et délicat, idéal pour vos soirées habillées.</p>
+                        <div class="price">89,00 €</div>
+                        <button class="buy-btn"><i class="fa-solid fa-cart-shopping"></i> Acheter</button>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="image-container">
+                        <img src="https://unsplash.com" alt="Chaussures">
+                        <span class="tag discount">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sneakers Urban Pro</h3>
+                        <p>Design urbain épuré et semelle ergonomique confortable.</p>
+                        <div class="price">76,00 €</div>
+                        <button class="buy-btn"><i class="fa-solid fa-cart-shopping"></i> Acheter</button>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card">
+                    <div class="image-container">
+                        <img src="https://unsplash.com" alt="Sac">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sac à Main en Cuir</h3>
+                        <p>Cuir véritable tanné végétal et finitions dorées.</p>
+                        <div class="price">145,00 €</div>
+                        <button class="buy-btn"><i class="fa-solid fa-cart-shopping"></i> Acheter</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SECTION À PROPOS -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-content">
+                    <span class="sub">Qui sommes-nous ?</span>
+                    <h2>L'art d'associer confort et élégance moderne</h2>
+                    <p>Fondée avec le désir de proposer des vêtements intemporels, notre boutique s'engage à sélectionner des matières durables.</p>
+                    <p>Chaque vêtement de notre collection raconte une histoire de savoir-faire unique.</p>
+                </div>
+                <div class="about-images">
+                    <img src="https://unsplash.com" alt="Mode 1">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SECTION CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2>Une Question ? Écrivez-nous</h2>
+                <p>Notre équipe service client vous répond sous 24h.</p>
+            </div>
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" required placeholder="Nom complet">
+                    <input type="email" required placeholder="Adresse Email">
+                </div>
+                <textarea rows="5" required placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                <button type="submit" class="submit-btn">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 6. PIED DE PAGE -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div>
+                    <h4>CHICBOUTIQUE</h4>
+                    <p>Votre destination mode incontournable pour un style minimaliste et élégant.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <a href="#">Accueil</a><br>
+                    <a href="#produits">Nos Produits</a>
+                </div>
+                <div>
+                    <h4>Aide</h4>
+                    <a href="#">Conditions</a><br>
+                    <a href="#">Politique</a>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <div class="newsletter-flex">
+                        <input type="email" placeholder="Votre email">
+                        <button>OK</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CHICBOUTIQUE. Tous droits réservés.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
